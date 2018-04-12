@@ -13,3 +13,4 @@
 
 ## Information
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [16进制与文本转换]()
