@@ -5,8 +5,7 @@
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
 ## 开发日志
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
-* [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
+* [第一阶段](https://github.com/ScnuWang/MessageBoard/wiki/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5)
 
 ## Communication
 * [MAQ](https://github.com/ScnuWang/MessageBoard/wiki/MAQ)
