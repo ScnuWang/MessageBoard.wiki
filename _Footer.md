@@ -1,1 +1,1 @@
-### Keep learning and you will be closer to success!
+不搞ICO，不当韭菜
