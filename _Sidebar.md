@@ -12,3 +12,4 @@
 * [白皮书](https://github.com/ScnuWang/MessageBoard/wiki/%E7%99%BD%E7%9A%AE%E4%B9%A6)
 
 ## Develop and learn
+* [开发进程](https://github.com/ScnuWang/MessageBoard/wiki/%E5%BC%80%E5%8F%91%E8%BF%9B%E7%A8%8B)
