@@ -8,7 +8,6 @@ Geth是以太坊的客户端之一，与web3.js一共包含了区块链分层的
 由于只能在以太坊上留下16进制的数据，故需要先把留言转换为16进制，然后再在转换后的字符串前面添加“0x”，才能存入以太坊。  
 
 3. 代码如何实现文本与16进制字符串自动转换？
-> [工具网站](https://www.bejson.com/convert/ox2str/)  
-代码实现
+> https://github.com/ScnuWang/MessageBoard/wiki/%E6%96%87%E6%9C%AC%E4%B8%8E16%E8%BF%9B%E5%88%B6%E4%BB%A3%E7%A0%81%E8%BD%AC%E6%8D%A2
 
 
