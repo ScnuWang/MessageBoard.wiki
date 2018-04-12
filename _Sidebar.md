@@ -1,5 +1,6 @@
 ## Getting Started
 * [开发环境](https://github.com/ScnuWang/MessageBoard/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
+* [安装开发环境](https://github.com/ScnuWang/MessageBoard/wiki/%E5%AE%89%E8%A3%85)
 
 ## Development log
 * [第一阶段](https://github.com/ScnuWang/MessageBoard/wiki/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5)
