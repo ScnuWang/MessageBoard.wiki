@@ -1,8 +1,5 @@
 ## Getting Started
-* [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
-* [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-* [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
-* [API Reference](http://onevcat.github.io/Kingfisher/)
+* [开发环境](https://github.com/ScnuWang/MessageBoard/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
 
 ## 开发日志
 * [第一阶段](https://github.com/ScnuWang/MessageBoard/wiki/%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5)
