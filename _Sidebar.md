@@ -15,3 +15,4 @@
 ## Develop and learn
 * [lite-server](https://github.com/ScnuWang/MessageBoard/wiki/lite-server)
 * [与以太坊的智能合约交互](https://github.com/ScnuWang/MessageBoard/wiki/%E4%B8%8E%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%9A%84%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E7%9A%84%E4%BA%A4%E4%BA%92)
+* [搭建自己的私有链]（https://github.com/ScnuWang/MessageBoard/wiki/%E6%90%AD%E5%BB%BA%E8%87%AA%E5%B7%B1%E7%9A%84%E7%A7%81%E6%9C%89%E9%93%BE）
