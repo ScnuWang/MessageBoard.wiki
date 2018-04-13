@@ -15,3 +15,4 @@
 ## Develop and learn
 * [开发进程](https://github.com/ScnuWang/MessageBoard/wiki/%E5%BC%80%E5%8F%91%E8%BF%9B%E7%A8%8B)
 * [lite-server](https://github.com/ScnuWang/MessageBoard/wiki/lite-server)
+* [与以太坊的智能合约交互](https://github.com/ScnuWang/MessageBoard/wiki/%E4%B8%8E%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%9A%84%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E7%9A%84%E4%BA%A4%E4%BA%92)
