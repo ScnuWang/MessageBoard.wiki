@@ -1,3 +1,4 @@
+jason@jason-VirtualBox:~/oz-workspace$ truffle migrate
 Using network 'development'.
 
 Running migration: 1_initial_migration.js
