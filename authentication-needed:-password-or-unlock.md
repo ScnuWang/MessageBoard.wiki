@@ -20,3 +20,7 @@ Error: authentication needed: password or unlock
     at endReadableNT (_stream_readable.js:1064:12)
     at _combinedTickCallback (internal/process/next_tick.js:138:11)
     at process._tickCallback (internal/process/next_tick.js:180:9)
+
+
+解决办法：解锁账户：personal.unlockAccount(web3.eth.coinbase, "password", 15000)  
+其中password部分为之前创建账户的密码，15000对应的是解锁的时间。
