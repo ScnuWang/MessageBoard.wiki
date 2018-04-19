@@ -19,3 +19,7 @@
    truffle compile
 5. 迁移智能合约
    truffle migrate  --network ropsten
+6. 异常：
+  Error encountered, bailing. Network state unknown. Review successful transactions manually.
+exceeds block gas limit
+
