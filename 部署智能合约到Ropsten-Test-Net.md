@@ -1,7 +1,8 @@
 
 0. 安装[HDWalletProvider模块](https://github.com/trufflesuite/truffle-hdwallet-provider#readme)  
    npm install truffle-hdwallet-provider
-1. 修改truffle.js
+1. 修改truffle.js  
+   引入HDWalletProvider 模块：var HDWalletProvider = require("truffle-hdwallet-provider");
 
    在network下添加
     `ropsten: {`
