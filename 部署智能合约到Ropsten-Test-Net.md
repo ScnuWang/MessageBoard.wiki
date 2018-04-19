@@ -25,3 +25,6 @@
   Error encountered, bailing. Network state unknown. Review successful transactions manually.
 exceeds block gas limit
 
+
+http://truffleframework.com/tutorials/using-infura-custom-provider
+
