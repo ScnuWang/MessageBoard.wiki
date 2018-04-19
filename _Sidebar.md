@@ -2,6 +2,7 @@
 * [开发环境](https://github.com/ScnuWang/MessageBoard/wiki/%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83)
 * [安装开发环境](https://github.com/ScnuWang/MessageBoard/wiki/%E5%AE%89%E8%A3%85)
 * [使用教程](https://github.com/ScnuWang/MessageBoard/wiki/%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+* [部署智能合约到Ropsten Test Net](https://github.com/ScnuWang/MessageBoard/wiki/%E9%83%A8%E7%BD%B2%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%88%B0Ropsten-Test-Net)
 
 ## Development log
 * [开发进程](https://github.com/ScnuWang/MessageBoard/wiki/%E5%BC%80%E5%8F%91%E8%BF%9B%E7%A8%8B)
