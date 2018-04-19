@@ -3,12 +3,12 @@
    npm install truffle-hdwallet-provider
 1. 修改truffle.js  
    引入HDWalletProvider 模块：var HDWalletProvider = require("truffle-hdwallet-provider");  
-   定义12个助记符：var mnemonic = "claw neither hedgehog pulse cinnamon become rally rally pistol love since now";
+   定义12个助记符：var mnemonic = "......"; // 通过注册inrura账户获取 （需要梯子）
 
    在network下添加
     ropsten: {
       provider: function() {
-        return new HDWalletProvider(mnemonic, "https://ropsten.infura.io/");
+        return new HDWalletProvider(mnemonic, "https://ropsten.infura.io/<acess token>");// <acess token>通过注册inrura账户获取
       },
       network_id: '3',
     },
