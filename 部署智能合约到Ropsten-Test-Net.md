@@ -1,3 +1,6 @@
+
+0. 安装HDWalletProvider模块
+   npm install truffle-hdwallet-provider
 1. 修改truffle.js
 
    在network下添加
