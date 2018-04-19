@@ -1,0 +1,16 @@
+1. 修改truffle.js
+
+   在network下添加
+    `ropsten: {`
+      `provider: new HDWalletProvider(mnemonic, "https://ropsten.infura.io/"),`
+      `network_id: '3',`
+    `},`
+2. 修改app.js
+    App.web3Provider = new Web3.providers.HttpProvider('https://ropsten.infura.io/');
+
+3. MetaMask 在Ropsten Test Net下登录一个包含余额的账户（余额可以到http://faucet.ropsten.be:3001/ 免费领取）
+
+4. 编译智能合约
+   truffle compile
+5. 迁移智能合约
+   truffle migrate  --network ropsten
