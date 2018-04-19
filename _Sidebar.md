@@ -20,3 +20,4 @@
 
 ## Exceptions
 * [authentication-needed:-password-or-unlock](https://github.com/ScnuWang/MessageBoard/wiki/authentication-needed:-password-or-unlock)
+* [Contract-has-not-been-deployed-to-detected-network-(network-artifact-mismatch)](https://github.com/ScnuWang/MessageBoard/wiki/Contract-has-not-been-deployed-to-detected-network-(network-artifact-mismatch))
