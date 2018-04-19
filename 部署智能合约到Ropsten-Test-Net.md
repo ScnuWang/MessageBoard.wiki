@@ -1,5 +1,5 @@
 
-0. 安装HDWalletProvider模块
+0. 安装[HDWalletProvider模块](https://github.com/trufflesuite/truffle-hdwallet-provider#readme)  
    npm install truffle-hdwallet-provider
 1. 修改truffle.js
 
