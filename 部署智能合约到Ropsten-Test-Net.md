@@ -23,7 +23,9 @@
    truffle migrate  --network ropsten
 6. 异常：
   Error encountered, bailing. Network state unknown. Review successful transactions manually.
-exceeds block gas limit
+exceeds block gas limit  
+  这个错误是由于 gas给的（或者消耗的）太多超出区块最大的gas限制量了（以太坊没有像比特币1M硬编码的限制，是通过Gas Limit来限制区块的大小）  
+  gas: Gas limit 默认值是 4712388.
 
 
 http://truffleframework.com/tutorials/using-infura-custom-provider
