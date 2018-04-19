@@ -6,10 +6,12 @@
    定义12个助记符：var mnemonic = "claw neither hedgehog pulse cinnamon become rally rally pistol love since now";
 
    在network下添加
-    `ropsten: {`
-      `provider: new HDWalletProvider(mnemonic, "https://ropsten.infura.io/"),`
-      `network_id: '3',`
-    `},`
+    ropsten: {
+      provider: function() {
+        return new HDWalletProvider(mnemonic, "https://ropsten.infura.io/");
+      },
+      network_id: '3',
+    },
 2. 修改app.js
     App.web3Provider = new Web3.providers.HttpProvider('https://ropsten.infura.io/');
 
