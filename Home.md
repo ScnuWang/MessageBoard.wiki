@@ -9,3 +9,11 @@
 2. 根据账户查询留言
 3. 查看当前总的留言数
 
+git clone https://github.com/ScnuWang/MessageBoard
+
+cd /root/MessageBoard
+
+npm run dev
+
+
+
