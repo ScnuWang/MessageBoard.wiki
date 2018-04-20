@@ -8,7 +8,7 @@
    在network下添加
     ropsten: {
       provider: function() {
-        return new HDWalletProvider(mnemonic, "https://ropsten.infura.io/acess_token");// acess token通过注册inrura账户获取
+        return new HDWalletProvider(mnemonic, "https://ropsten.infura.io/acess_token"); // acess token通过注册inrura账户获取
       },
       network_id: 3,
     },
