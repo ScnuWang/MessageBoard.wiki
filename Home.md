@@ -3,7 +3,7 @@
 
 
 
-最简本地部署步骤(前提已安装NodeJs、git,不知道如何安装的，可以移步至这里)：
+最简本地部署步骤(前提：已安装NodeJs、git,不知道如何安装的，可以移步至这里)：
 
 1. git clone https://github.com/ScnuWang/MessageBoard
 
