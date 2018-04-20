@@ -11,7 +11,7 @@
 
 3. npm run dev
 
-4. 浏览器安装MeteMask插件（http://8btc.com/thread-76137-1-5.html），注册Ropsten账户并领取免费的ETH（http://faucet.ropsten.be:3001/  一个账户只能领取一个ETH）
+4. 浏览器安装MeteMask插件[MeteMask插件使用教程]（http://8btc.com/thread-76137-1-5.html），注册Ropsten账户并领取免费的ETH（http://faucet.ropsten.be:3001/) ,一个账户只能领取一个ETH
 
 
 
