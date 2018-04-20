@@ -8,12 +8,12 @@
    在network下添加
     ropsten: {
       provider: function() {
-        return new HDWalletProvider(mnemonic, "https://ropsten.infura.io/<acess token>");// <acess token>通过注册inrura账户获取
+        return new HDWalletProvider(mnemonic, "https://ropsten.infura.io/acess_token");// acess token通过注册inrura账户获取
       },
-      network_id: '3',
+      network_id: 3,
     },
 2. 修改app.js
-    App.web3Provider = new Web3.providers.HttpProvider('https://ropsten.infura.io/');
+    App.web3Provider = new Web3.providers.HttpProvider('https://ropsten.infura.io/acess_token');// acess token通过注册inrura账户获取
 
 3. MetaMask 在Ropsten Test Net下登录一个包含余额的账户（余额可以到http://faucet.ropsten.be:3001/ 免费领取）
 
