@@ -1,19 +1,17 @@
-留言板---记录你最想记录的时刻
-----===一句话，一辈子
+一款基于以太坊智能合约的简版留言板-----旨在学习基于以太坊智能合约的开发及部署流程。
 
 
-留言板的条数应该有所限制，每次留言都是一次调用智能合约。
 
-智能合约功能：
-1. 留言
-2. 根据账户查询留言
-3. 查看当前总的留言数
 
-git clone https://github.com/ScnuWang/MessageBoard
+最简本地部署步骤(前提已安装NodeJs、git,不知道如何安装的，可以移步至这里)：
 
-cd /root/MessageBoard
+1. git clone https://github.com/ScnuWang/MessageBoard
 
-npm run dev
+2. cd /root/MessageBoard
+
+3. npm run dev
+
+4. 浏览器安装MeteMask插件，注册Ropsten账户并领取免费的ETH
 
 
 
