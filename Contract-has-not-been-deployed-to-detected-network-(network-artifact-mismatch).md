@@ -6,4 +6,4 @@ Contract has not been deployed to detected network (network/artifact mismatch)�
 2. 检查配置（端口，networkid等）是否一致
 3. 检查Metamask连接的网络是否是自己的私有链
 
-最后无意中才发现自己的MetaMask连接的不是私有链客户端
+最后无意中才发现自己的MetaMask连接的不是私有客户端
