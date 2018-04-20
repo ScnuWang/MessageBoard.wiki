@@ -28,5 +28,5 @@ exceeds block gas limit
   gas: Gas limit 默认值是 4712388.
 
 
-  [Truffle发布到Ropsten官方博客](http://truffleframework.com/tutorials/using-infura-custom-provider)
+ 7. [Truffle发布到Ropsten官方博客](http://truffleframework.com/tutorials/using-infura-custom-provider)
 
